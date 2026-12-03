@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-03T06:12:37.204Z",
+  "channels": [
+    {
+      "id": "prodclub",
+      "label": "ProdClub",
+      "description": "ChatGPT Plus / Pro 原号直充与 Codex 接码，支付宝下单，自动开通。",
+      "purchaseUrl": "https://prodclub.ai/r/ND2RR7",
+      "fetchedAt": "2026-12-03T06:12:37.204Z",
+      "stale": false,
+      "products": [
+        {
+          "id": "prodclub:off_pmfxenbsaiazh6y3xoik",
+          "channel": "prodclub",
+          "group": "ai",
+          "name": "ChatGPT Plus",
+          "description": "不可覆盖plus，需要免费版账号才可开通。",
+          "priceCents": 12800,
+          "originalPriceCents": 16800,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "现货",
+          "monogram": "GPT",
+          "tags": [
+            "菲律宾",
+            "1 个月",
+            "原号直充"
+          ],
+          "purchaseUrl": "https://prodclub.ai/r/ND2RR7",
+          "isPromo": true
+        },
+        {
+          "id": "prodclub:off_onwpisxhlkrpf3xstst2",
+          "channel": "prodclub",
+          "group": "ai",
+          "name": "ChatGPT Pro 5x",
+          "description": "需要免费版账号或已有菲区plus覆盖才可开通。",
+          "priceCents": 68000,
+          "originalPriceCents": 80000,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "现货",
+          "monogram": "GPT",
+          "tags": [
+            "菲律宾",
+            "1 个月",
+            "原号直充"
+          ],
+          "purchaseUrl": "https://prodclub.ai/r/ND2RR7",
+          "isPromo": true
+        },
+        {
+          "id": "prodclub:off_vx7ahnzymsncm6zjsvzf",
+          "channel": "prodclub",
+          "group": "ai",
+          "name": "ChatGPT Pro 20x",
+          "description": "需要免费版账号或已有菲区plus覆盖才可开通。",
+          "priceCents": 111600,
+          "originalPriceCents": 158800,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "现货",
+          "monogram": "GPT",
+          "tags": [
+            "菲律宾",
+            "1 个月",
+            "原号直充"
+          ],
+          "purchaseUrl": "https://prodclub.ai/r/ND2RR7",
+          "isPromo": true
+        },
+        {
+          "id": "prodclub:off_rsrbkyigmx5da3vfx4gg",
+          "channel": "prodclub",
+          "group": "ai",
+          "name": "ChatGPT Pro 50x",
+          "description": "需要免费版账号或已有菲区plus覆盖才可开通。",
+          "priceCents": 334600,
+          "originalPriceCents": 430000,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "现货",
+          "monogram": "GPT",
+          "tags": [
+            "菲律宾",
+            "1 个月",
+            "原号直充"
+          ],
+          "purchaseUrl": "https://prodclub.ai/r/ND2RR7",
+          "isPromo": true
+        },
+        {
+          "id": "prodclub:off_jso6bjm7izdtwx2iqrf2",
+          "channel": "prodclub",
+          "group": "verify",
+          "name": "ChatGPT/Codex 接码",
+          "description": "只能用于 codex首次登陆接码！！！",
+          "priceCents": 900,
+          "originalPriceCents": 2500,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "现货",
+          "monogram": "SMS",
+          "tags": [
+            "美国",
+            "接码交付"
+          ],
+          "purchaseUrl": "https://prodclub.ai/r/ND2RR7",
+          "isPromo": true
+        }
+      ]
+    },
+    {
+      "id": "haoyue",
+      "label": "Haoyue",
+      "description": "GPT、Claude、Gemini、Telegram 等订阅与验证服务，自动或人工交付。",
+      "purchaseUrl": "https://haoyue.ai/register?ref=HA0YUE",
+      "fetchedAt": "2026-12-03T06:12:37.204Z",
+      "stale": false,
+      "products": [
+        {
+          "id": "haoyue:2",
+          "channel": "haoyue",
+          "group": "ai",
+          "name": "GPT Plus 1个月 官方直冲",
+          "description": "GPT相关 · 自动发货",
+          "priceCents": 11500,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "剩余 67 件",
+          "imageUrl": "https://haoyue.ai/api/media/86882249af1f7b994f4ca122d80f6754661ecdccc7bb3d1db2fe03b9effc1be9.png",
+          "monogram": "GPT",
+          "tags": [
+            "GPT相关",
+            "自动发货"
+          ],
+          "purchaseUrl": "https://haoyue.ai/register?ref=HA0YUE",
+          "isPromo": false
+        },
+        {
+          "id": "haoyue:3",
+          "channel": "haoyue",
+          "group": "ai",
+          "name": "GPT Pro100 1个月 官方直冲",
+          "description": "GPT相关 · 自动发货",
+          "priceCents": 67000,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "剩余 29 件",
+          "imageUrl": "https://haoyue.ai/api/media/86882249af1f7b994f4ca122d80f6754661ecdccc7bb3d1db2fe03b9effc1be9.png",
+          "monogram": "GPT",
+          "tags": [
+            "GPT相关",
+            "自动发货"
+          ],
+          "purchaseUrl": "https://haoyue.ai/register?ref=HA0YUE",
+          "isPromo": false
+        },
+        {
+          "id": "haoyue:4",
+          "channel": "haoyue",
+          "group": "ai",
+          "name": "GPT Pro200 1个月 官方直冲",
+          "description": "GPT相关 · 自动发货",
+          "priceCents": 110000,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "剩余 18 件",
+          "imageUrl": "https://haoyue.ai/api/media/86882249af1f7b994f4ca122d80f6754661ecdccc7bb3d1db2fe03b9effc1be9.png",
+          "monogram": "GPT",
+          "tags": [
+            "GPT相关",
+            "自动发货"
+          ],
+          "purchaseUrl": "https://haoyue.ai/register?ref=HA0YUE",
+          "isPromo": false
+        },
+        {
+          "id": "haoyue:12",
+          "channel": "haoyue",
+          "group": "ai",
+          "name": "GPT Pro500 1个月 智利区官方直冲",
+          "description": "GPT相关 · 自动发货",
+          "priceCents": 320000,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "剩余 10 件",
+          "imageUrl": "https://haoyue.ai/api/media/86882249af1f7b994f4ca122d80f6754661ecdccc7bb3d1db2fe03b9effc1be9.png",
+          "monogram": "GPT",
+          "tags": [
+            "GPT相关",
+            "自动发货"
+          ],
+          "purchaseUrl": "https://haoyue.ai/register?ref=HA0YUE",
+          "isPromo": false
+        },
+        {
+          "id": "haoyue:1",
+          "channel": "haoyue",
+          "group": "ai",
+          "name": "GPT GO 1个月 官方直冲",
+          "description": "GPT相关 · 自动发货",
+          "priceCents": 4000,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "剩余 20 件",
+          "imageUrl": "https://haoyue.ai/api/media/86882249af1f7b994f4ca122d80f6754661ecdccc7bb3d1db2fe03b9effc1be9.png",
+          "monogram": "GPT",
+          "tags": [
+            "GPT相关",
+            "自动发货"
+          ],
+          "purchaseUrl": "https://haoyue.ai/register?ref=HA0YUE",
+          "isPromo": false
+        },
+        {
+          "id": "haoyue:14",
+          "channel": "haoyue",
+          "group": "verify",
+          "name": "Claude KYC Persona（非门户）验证",
+          "description": "Claude相关 · 自动发货",
+          "priceCents": 8000,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "剩余 233 件",
+          "imageUrl": "https://haoyue.ai/api/media/326b8169f00bdf42e48a0756e45262bf5e900adaa7cbe1ce292b300c626e1fe0.jpg",
+          "monogram": "CLA",
+          "tags": [
+            "Claude相关",
+            "自动发货"
+          ],
+          "purchaseUrl": "https://haoyue.ai/register?ref=HA0YUE",
+          "isPromo": false
+        },
+        {
+          "id": "haoyue:13",
+          "channel": "haoyue",
+          "group": "verify",
+          "name": "Claude KYC Portal（门户）验证",
+          "description": "Claude相关 · 自动发货",
+          "priceCents": 16000,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "剩余 262 件",
+          "imageUrl": "https://haoyue.ai/api/media/326b8169f00bdf42e48a0756e45262bf5e900adaa7cbe1ce292b300c626e1fe0.jpg",
+          "monogram": "CLA",
+          "tags": [
+            "Claude相关",
+            "自动发货"
+          ],
+          "purchaseUrl": "https://haoyue.ai/register?ref=HA0YUE",
+          "isPromo": false
+        },
+        {
+          "id": "haoyue:11",
+          "channel": "haoyue",
+          "group": "verify",
+          "name": "GPT（Codex）接码服务",
+          "description": "GPT相关 · 自动发货",
+          "priceCents": 500,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "剩余 50 件",
+          "imageUrl": "https://haoyue.ai/api/media/c6339d3f043348c202ea36e048112b4cd2fe95c69cdd0a980d81414054f0b99d.png",
+          "monogram": "GPT",
+          "tags": [
+            "GPT相关",
+            "自动发货"
+          ],
+          "purchaseUrl": "https://haoyue.ai/register?ref=HA0YUE",
+          "isPromo": false
+        },
+        {
+          "id": "haoyue:7",
+          "channel": "haoyue",
+          "group": "comms",
+          "name": "Telegram Premium 3个月",
+          "description": "Telegram · 人工交付",
+          "priceCents": 9000,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "库存充足",
+          "imageUrl": "https://haoyue.ai/api/media/485bd3f3a71ada97f52a670d4f38c67cf05d96f8173ad080dad0f9af7190096a.png",
+          "monogram": "TEL",
+          "tags": [
+            "Telegram",
+            "人工交付"
+          ],
+          "purchaseUrl": "https://haoyue.ai/register?ref=HA0YUE",
+          "isPromo": false
+        },
+        {
+          "id": "haoyue:8",
+          "channel": "haoyue",
+          "group": "comms",
+          "name": "Telegram Premium 6个月",
+          "description": "Telegram · 人工交付",
+          "priceCents": 12000,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "库存充足",
+          "imageUrl": "https://haoyue.ai/api/media/485bd3f3a71ada97f52a670d4f38c67cf05d96f8173ad080dad0f9af7190096a.png",
+          "monogram": "TEL",
+          "tags": [
+            "Telegram",
+            "人工交付"
+          ],
+          "purchaseUrl": "https://haoyue.ai/register?ref=HA0YUE",
+          "isPromo": false
+        },
+        {
+          "id": "haoyue:9",
+          "channel": "haoyue",
+          "group": "comms",
+          "name": "Telegram Premium 12个月",
+          "description": "Telegram · 人工交付",
+          "priceCents": 22000,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "库存充足",
+          "imageUrl": "https://haoyue.ai/api/media/485bd3f3a71ada97f52a670d4f38c67cf05d96f8173ad080dad0f9af7190096a.png",
+          "monogram": "TEL",
+          "tags": [
+            "Telegram",
+            "人工交付"
+          ],
+          "purchaseUrl": "https://haoyue.ai/register?ref=HA0YUE",
+          "isPromo": false
+        },
+        {
+          "id": "haoyue:5",
+          "channel": "haoyue",
+          "group": "other",
+          "name": "欧易（OKX）使用教程",
+          "description": "欧易（OKX）使用教程",
+          "priceCents": 999900,
+          "currency": "CNY",
+          "inStock": true,
+          "stockLabel": "有货",
+          "imageUrl": "https://haoyue.ai/api/media/4e3cb10164461b6a9669a77d82b6caf95f4e9bf8096398c10b6bf65aeaf1277c.png",
+          "monogram": "欧易",
+          "tags": [
+            "加密货币使用教程",
+            "人工交付"
+          ],
+          "purchaseUrl": "https://haoyue.ai/register?ref=HA0YUE",
+          "isPromo": false
+        }
+      ]
+    }
+  ]
+}
